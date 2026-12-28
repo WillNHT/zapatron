@@ -17,7 +17,7 @@ Your browser asks these directly when you make labels.
 | **Wikipedia** | a description, and screenshots or a cover when nobody else has one |
 | **Wikimedia Commons** | the publisher's logo, some game logos |
 
-The page contains no game art. Your list stays in your own browser; **Export zip** takes it to another one.
+The page contains no game art, and it stores nothing: no games, no keys, no settings, no cookies. Everything you type is only in that browser tab, and gone when you close or reload it. **Export zip** keeps your labels; **Import** opens them again. (Your browser may keep downloaded pictures in its cache, as with any website.)
 
 ## SteamGridDB, with everybody's own key
 SteamGridDB has the biggest choice of covers, logos and wide art, but it only answers programs, not web pages. So the page needs a small relay in between: [relay/worker.js](relay/worker.js). It runs in a free Cloudflare account, for everybody who uses the page.
@@ -25,9 +25,9 @@ SteamGridDB has the biggest choice of covers, logos and wide art, but it only an
 1. [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/WillNHT/zapatron/tree/master/relay)
 2. Put the address it gets, like `https://zapatron-relay.<something>.workers.dev`, in [config.js](config.js).
 
-From then on, everybody can type their own free [SteamGridDB key](https://www.steamgriddb.com/profile/preferences/api) in the window where you choose a picture. The key stays in their own browser. It passes through the relay to SteamGridDB with each question, and the relay stores and logs nothing. There is no shared key.
+From then on, everybody can type their own free [SteamGridDB key](https://www.steamgriddb.com/profile/preferences/api) in the window where you choose a picture. The key isn't stored: it's gone when the tab closes. It passes through the relay to SteamGridDB with each question, and the relay stores and logs nothing. There is no shared key.
 
-The relay only answers the pages listed at the top of `worker.js`, and only passes on searches and pictures.
+In a browser, the relay only answers the pages listed at the top of `worker.js`. A program can pretend to be one of them, but all it gets is searches, with a key of its own, and pictures.
 
 ## Your own copy
 Fork this repository. In the fork, go to **Settings → Pages**, choose **Deploy from a branch**, then **master** and **/ (root)**, and **Save**. A minute or two later it's at `https://<your name>.github.io/zapatron/`. For SteamGridDB you need your own relay, with `https://<your name>.github.io` in the `PAGES` list of `worker.js`.
