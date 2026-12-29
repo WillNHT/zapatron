@@ -4,6 +4,7 @@
 |---|---|---|
 | `3d/three-r184.js` | [three.js](https://threejs.org), copyright 2010-2026 three.js authors | MIT, below |
 | Platform logo drawings in `app.js` | [Simple Icons](https://simpleicons.org) | CC0 |
+| Platform and maker logos in their own colours, in `app.js` | Wikimedia Commons, listed at the end; each is its owner's trademark | see each file's page there |
 | Rating marks in `app.js` | Wikimedia Commons; the marks are the Entertainment Software Association's trademarks | |
 | Rooms in `3d/` | [Poly Haven](https://polyhaven.com) | CC0 |
 | Surface scans in `3d/` | [ambientCG](https://ambientcg.com) | CC0 |
@@ -114,3 +115,58 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+
+## Logos from Wikimedia Commons
+Made smaller, and some split into symbol and lettering. Each has its own page, with its author and licence, at `https://commons.wikimedia.org/wiki/File:` followed by its name.
+
+- Activision.svg
+- Bandai Namco Entertainment logo.svg
+- Bandai Namco logo (2022).svg
+- Capcom logo.svg
+- Dreamcast logo NTSC.svg
+- Dreamcast logo PAL.svg
+- Electronic Arts 2020.svg
+- Electronic Arts historical logo 80s.svg
+- Enix.svg
+- Family Computer logo.svg
+- Konami 3rd logo.png
+- Konami 4th logo 1.svg
+- Konami 4th logo 2.svg
+- Logo Bandai.svg
+- NES logo.svg
+- Nintendo 3DS logo.svg
+- Nintendo 64 wordmark.svg
+- Nintendo DS Logo.svg
+- Nintendo Game Boy Logo.svg
+- Nintendo GameCube Official Logo.svg
+- Nintendo GameCube symbol logo.svg
+- Nintendo gray logo.svg
+- Nintendo red logo.svg
+- Nintendo Super Famicom logo.svg
+- Nintendo Switch Logo (without text).svg
+- Nintendo Switch logo.svg
+- Nintendo.svg
+- PlayStation 2 logo.svg
+- PlayStation 3 logo (2009).svg
+- PlayStation 3 Logo.svg
+- PlayStation 4 logo and wordmark.svg
+- PlayStation 5 logo and wordmark.svg
+- Playstation logo colour.svg
+- PlayStation logo.svg
+- PlayStation Vita logo.svg
+- PlayStation wordmark (1994-2009).svg
+- PSone logo.svg
+- PSP Logo.svg
+- Sega genesis logo.svg
+- SEGA logo.svg
+- Sega Saturn Black Logo.svg
+- Sega Saturn Japanese logo with blue planet.svg
+- SNES logo.svg
+- Sony Computer Entertainment logo (No Trademark).svg
+- Sony Interactive Entertainment logo (2016).svg
+- Square Enix logo.svg
+- Square Soft logo.svg
+- Super Famicom logo.svg
+- Wii.svg
+- WiiU.svg
+- Xbox Logo 2001.svg

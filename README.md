@@ -15,9 +15,18 @@ Your browser asks these directly when you make labels.
 | **Steam** | cover, logo, wide art of games sold there |
 | **libretro thumbnails** | box art and screenshots of console games |
 | **Wikipedia** | a description, and screenshots or a cover when nobody else has one |
-| **Wikimedia Commons** | the publisher's logo, some game logos |
+| **Wikimedia Commons** | the publisher's logo if it isn't built in, some game logos |
 
 The page contains no game art, and it stores nothing: no games, no keys, no settings, no cookies. Everything you type is only in that browser tab, and gone when you close or reload it. **Export zip** keeps your labels; **Import** opens them again. (Your browser may keep downloaded pictures in its cache, as with any website.)
+
+## Platform styles
+Every platform has its real logo and colours, and big makers have the logo from the year the game came out: a 2002 game gets the 2002 one. **Platform style** changes the colours, logo, lettering and pattern for one game, for every game of that platform, or for all games. Your own picture works too.
+
+## A game nobody knows
+**Fill it in yourself** asks for the words and your own pictures, step by step, and looks nothing up.
+
+## Finish and print
+Choose satin, gloss or matte per label, per game or for all games, and see it on the card in 3D, worn if you like. The **Print** tab shows the sheets before you print them; every finish gets its own sheets.
 
 ## SteamGridDB, with everybody's own key
 SteamGridDB has the biggest choice of covers, logos and wide art, but it only answers programs, not web pages. So the page needs a small relay in between: [relay/worker.js](relay/worker.js). It runs in a free Cloudflare account, for everybody who uses the page.
