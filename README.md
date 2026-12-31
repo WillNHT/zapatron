@@ -20,13 +20,18 @@ Your browser asks these directly when you make labels.
 The page contains no game art, and it stores nothing: no games, no keys, no settings, no cookies. Everything you type is only in that browser tab, and gone when you close or reload it. **Export zip** keeps your labels; **Import** opens them again. (Your browser may keep downloaded pictures in its cache, as with any website.)
 
 ## Platform styles
-Every platform has its real logo and colours, and big makers have the logo from the year the game came out: a 2002 game gets the 2002 one. **Platform style** changes the colours, logo, lettering and pattern for one game, for every game of that platform, or for all games. Your own picture works too.
+Every platform has its real logo and colours, and big makers have the logo from the year the game came out: a 2002 game gets the 2002 one. **Platform style** changes the colours, logo, lettering and pattern for one game, for every game of that platform, or for all games. Your own picture works too. **Change** next to the publisher's or developer's logo searches for another name, year or company.
+
+## No good wide art?
+The long sides and the bottom can have a gradient instead: tap one of up to six, in colours taken from the game's cover. A gradient is also a layer you can add to any label. Every layer has its own opacity.
 
 ## A game nobody knows
 **Fill it in yourself** asks for the words and your own pictures, step by step, and looks nothing up.
 
 ## Finish and print
 Choose satin, gloss or matte per label, per game or for all games, and see it on the card in 3D, worn if you like. The **Print** tab shows the sheets before you print them; every finish gets its own sheets.
+
+**For a print shop that cuts the labels:** choose *Print shop: artwork and a cut mask*. You get a PDF with the artwork and the cut lines on layers of their own (spot colour `CutContour`), the lines as SVG, a black-and-white mask, and a note for the shop.
 
 ## SteamGridDB, with everybody's own key
 SteamGridDB has the biggest choice of covers, logos and wide art, but it only answers programs, not web pages. So the page needs a small relay in between: [relay/worker.js](relay/worker.js). It runs in a free Cloudflare account, for everybody who uses the page.
